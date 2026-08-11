@@ -29,6 +29,7 @@ class RequestAf{
       disableAdvertisingIdentifier: false,
       disableCollectASA: false,
       manualStart: true,
+      showDebug: true,
     ));
     await _appsflyerSdk?.initSdk(registerConversionDataCallback: true);
     _appsflyerSdk?.setCustomerUserId(distinctId);
@@ -78,13 +79,13 @@ class RequestAf{
     aPackageAfCall=call;
   }
 
-  uploadAdRevenue(String networkName,double revenue,String adId,String pointName,AFMediationNetwork mediationNetwork){
-    FlutterCheckAf.instance.log("check user---> logAdRevenue--->networkName:$networkName--revenue:$revenue--adId:$adId--pointName:$pointName");
+  uploadAdRevenue(String networkName,double revenue,String adId,String pointName,AFMediationNetwork mediationNetwork,String currencyCode){
+    FlutterCheckAf.instance.log("check user---> logAdRevenue--->networkName:$networkName--revenue:$revenue--adId:$adId--pointName:$pointName--currencyCode:$currencyCode");
     _appsflyerSdk?.logAdRevenue(
         AdRevenueData(
             monetizationNetwork: networkName,
             mediationNetwork: mediationNetwork.value,
-            currencyIso4217Code: "USD",
+            currencyIso4217Code: currencyCode,
             revenue: revenue,
             additionalParameters: {
               "adRevenueUnit": adId,

@@ -70,8 +70,8 @@ class FlutterCheckAf {
     _requestCloak?.setAPackageCloakCall(cloakCall);
   }
 
-  uploadAdRevenue(String networkName,double revenue,String adId,String pointName,AFMediationNetwork mediationNetwork){
-    _requestAf?.uploadAdRevenue(networkName, revenue, adId, pointName,mediationNetwork);
+  uploadAdRevenue(String networkName,double revenue,String adId,String pointName,AFMediationNetwork mediationNetwork,String currencyCode){
+    _requestAf?.uploadAdRevenue(networkName, revenue, adId, pointName,mediationNetwork,currencyCode);
   }
 
   logEvent({
