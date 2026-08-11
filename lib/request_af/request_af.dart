@@ -29,7 +29,6 @@ class RequestAf{
       disableAdvertisingIdentifier: false,
       disableCollectASA: false,
       manualStart: true,
-      showDebug: true,
     ));
     await _appsflyerSdk?.initSdk(registerConversionDataCallback: true);
     _appsflyerSdk?.setCustomerUserId(distinctId);
