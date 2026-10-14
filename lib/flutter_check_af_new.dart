@@ -1,11 +1,14 @@
 
-import 'package:appsflyer_sdk_plus/appsflyer_sdk.dart';
+import 'package:flutter_check_af_new/appsflyer_sdk_internal.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter_check_af_new/request_af/request_af.dart';
 import 'package:flutter_check_af_new/request_cloak/request_cloak.dart';
 import 'package:flutter_check_af_new/callback/request_callback.dart';
 import 'package:flutter_check_af_new/request_referrer/request_referrer.dart';
 import 'package:flutter_check_af_new/storage/storage_hep.dart';
+
+export 'package:flutter_check_af_new/appsflyer_sdk_internal.dart'
+    show AFMediationNetwork;
 
 class FlutterCheckAf {
   static final FlutterCheckAf _instance = FlutterCheckAf();
@@ -87,3 +90,4 @@ class FlutterCheckAf {
     }
   }
 }
+

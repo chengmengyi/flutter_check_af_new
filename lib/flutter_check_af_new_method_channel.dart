@@ -15,3 +15,4 @@ class MethodChannelFlutterCheckAf extends FlutterCheckAfPlatform {
     return version;
   }
 }
+

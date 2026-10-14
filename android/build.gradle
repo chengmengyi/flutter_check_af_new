@@ -50,6 +50,9 @@ android {
     }
 
     dependencies {
+        implementation 'androidx.appcompat:appcompat:1.0.0'
+        implementation 'com.appsflyer:af-android-sdk:6.15.2'
+        implementation 'com.android.installreferrer:installreferrer:2.1'
         testImplementation 'org.jetbrains.kotlin:kotlin-test'
         testImplementation 'org.mockito:mockito-core:5.0.0'
     }

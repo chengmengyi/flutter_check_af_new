@@ -28,3 +28,4 @@ class AfStorageHep{
     _getStorage.write(_localCheckUserKey, result);
   }
 }
+

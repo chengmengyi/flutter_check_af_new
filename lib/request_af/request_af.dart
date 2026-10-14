@@ -1,4 +1,5 @@
-import 'package:appsflyer_sdk_plus/appsflyer_sdk.dart';
+import 'package:flutter_check_af_new/appsflyer_sdk_internal.dart';
+import 'package:flutter/foundation.dart';
 import 'package:flutter_check_af_new/flutter_check_af_new.dart';
 import 'package:flutter_check_af_new/callback/request_callback.dart';
 import 'package:flutter_check_af_new/storage/storage_hep.dart';
@@ -29,6 +30,7 @@ class RequestAf{
       disableAdvertisingIdentifier: false,
       disableCollectASA: false,
       manualStart: true,
+      showDebug: kDebugMode,
     ));
     await _appsflyerSdk?.initSdk(registerConversionDataCallback: true);
     _appsflyerSdk?.setCustomerUserId(distinctId);
@@ -103,3 +105,4 @@ class RequestAf{
     FlutterCheckAf.instance.log("check user---> logEvent--->result:$result---->networkName:$eventName-->eventValues:$eventValues");
   }
 }
+
